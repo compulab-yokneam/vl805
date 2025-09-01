@@ -1,72 +1,62 @@
 [verb][vl805.c ] 1402:parse_opt           : >>
-[verb][vl805.c ] 1414:parse_opt           : p(112), 6
-[verb][vl805.c ] 1414:parse_opt           : w(119), fw00013705_020000.bin
-[verb][vl805.c ] 0996:load_fw_from_file   : >> fw00013705_020000.bin
-[verb][vl805.c ] 1033:load_fw_from_file   : << nread(1) fw_file_buf(0xaaaabe530980) fw_file_size(131008)fw_file_buf_dword(0xaaaabe530980) fw_file_size_dword(32752)
-[verb][vl805.c ] 1414:parse_opt           : ÿ(-1), 
-[verb][vl805.c ] 1553:parse_opt           : << 00000010
-[verb][vl805.c ] 1314:scan_host           : [0xaaaad1bf47a0] >> 0000:00:00.00-0000:0000
-[verb][vl805.c ] 1322:scan_host           : [0xaaaad1bf47a0] << !pci_filter_match
-[verb][vl805.c ] 1314:scan_host           : [0xaaaad1bf4660] >> 0000:01:00.00-0000:0000
-[verb][vl805.c ] 1354:scan_host           : [0xaaaad1bf4660] << 0000:01:00.00-1106:3483
-[verb][vl805.c ] 1263:run_op_on_host      : [0000:01:00.00-1106:3483] >> option(10)
-[verb][vl805.c ] 1050:op_write_fw         : [0000:01:00.00-1106:3483] >>
-[verb][vl805.c ] 0525:spi_init            : [0000:01:00.00-1106:3483] >>
-[verb][vl805.c ] 0547:spi_init            : [0000:01:00.00-1106:3483] <<
-[verb][vl805.c ] 0864:config_flash_info   : [0000:01:00.00-1106:3483] >>
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(FlashType) key(0) value(0xffffdde16e88)
-[verb][vl805.c ] 0220:ini_get_string      : [FlashType] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(FlashType) key(0) value(MX25L512)
-[verb][vl805.c ] 0881:config_flash_info   : [0000:01:00.00-1106:3483] 0: MX25L512
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(FlashID) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(FlashID) value(C22014)
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(ReadID) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(ReadID) value(9F)
-[verb][vl805.c ] 0590:spi_read_id         : [0000:01:00.00-1106:3483] >> rid(0000009f) rid_len(00000001)
-[verb][vl805.c ] 0638:spi_read_id         : [0000:01:00.00-1106:3483] << data(ffc22014)
-[verb][vl805.c ] 0906:config_flash_info   : [0000:01:00.00-1106:3483] 0: ifid(00c22014) irid(0000009f)ifid_len(3) irid_len(1) hfid(ffc22014)
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(WriteEnable) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(WriteEnable) value(06)
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(WriteStatus) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(WriteStatus) value(01)
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(ChipErase) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(ChipErase) value(60)
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(ReadData) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(ReadData) value(03)
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(ReadStatus) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(ReadStatus) value(05)
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(PageProgram) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(PageProgram) value(02)
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(ClockRate) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(ClockRate) value(32)
-[verb][vl805.c ] 0188:ini_get_string      : >> file(SpiFlash.ini) section(MX25L512) key(PageSize) value(0xffffdde16ea8)
-[verb][vl805.c ] 0220:ini_get_string      : [MX25L512] Found
-[verb][vl805.c ] 0248:ini_get_string      : << file(SpiFlash.ini) section(MX25L512) key(PageSize) value(100)
-[info][vl805.c ] 0949:config_flash_info   : FlashType[0] = MX25L512
-[info][vl805.c ] 0950:config_flash_info   :  clk_rate     = 0x32
-[info][vl805.c ] 0951:config_flash_info   :  write_enable   = 06
-[info][vl805.c ] 0952:config_flash_info   :  write_disable  = 04
-[info][vl805.c ] 0953:config_flash_info   :  write_status   = 01
-[info][vl805.c ] 0954:config_flash_info   :  chip_erase     = 60
-[info][vl805.c ] 0955:config_flash_info   :  read_data      = 03
-[info][vl805.c ] 0956:config_flash_info   :  read_status    = 05
-[info][vl805.c ] 0957:config_flash_info   :  page_program   = 02
-[info][vl805.c ] 0958:config_flash_info   :  page_size      = 0100
-0000:01:00.00-1106:3483: writing firmware ...
-[verb][vl805.c ] 0652:spi_erase_flash     : [0000:01:00.00-1106:3483] >>
-[verb][vl805.c ] 0685:spi_erase_flash     : [0000:01:00.00-1106:3483] << RET_SUCCESS
-[info][vl805.c ] 1082:op_write_fw         : NumDwordPerPage: 64
-[verb][vl805.c ] 0773:spi_read_data       : [0000:01:00.00-1106:3483] >> addr(0) dw_cnt(7ff0) dw_buf(0xaaaabe530980) is_verify(1)
-[verb][vl805.c ] 0832:spi_read_data       : [0000:01:00.00-1106:3483] << RET_SUCCESS
-0000:01:00.00-1106:3483: write firmware(fw00013705_020000.bin) to host success, please reboot system
+[verb][vl805.c ] 1553:parse_opt           : << 00000040
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b7d60] >> 0000:00:0a.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b7d60] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b7c20] >> 0000:00:1c.02-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b7c20] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b7ae0] >> 0000:00:1f.04-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b7ae0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b79a0] >> 0000:00:14.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b79a0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b7860] >> 0000:00:02.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b7860] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b7720] >> 0000:00:1c.04-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b7720] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b75e0] >> 0000:00:14.02-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b75e0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b74a0] >> 0000:00:1d.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b74a0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b7360] >> 0000:05:00.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b7360] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b7220] >> 0000:00:06.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b7220] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b70e0] >> 0000:00:1a.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b70e0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b6fa0] >> 0000:00:00.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b6fa0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b6e60] >> 0000:00:1f.03-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b6e60] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b6d20] >> 0000:07:00.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b6d20] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b6be0] >> 0000:00:1f.05-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b6be0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b6aa0] >> 0000:00:1b.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b6aa0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b6960] >> 0000:01:00.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b6960] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b6820] >> 0000:00:16.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b6820] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b66e0] >> 0000:00:14.03-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b66e0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b65a0] >> 0000:08:00.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b65a0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b6460] >> 0000:00:01.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b6460] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b6320] >> 0000:02:00.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b6320] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b61e0] >> 0000:00:1b.04-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b61e0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b60a0] >> 0000:00:1f.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b60a0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b5f60] >> 0000:09:00.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b5f60] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b5e20] >> 0000:00:08.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b5e20] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b5ce0] >> 0000:00:1c.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b5ce0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b5ba0] >> 0000:00:17.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b5ba0] << !pci_filter_match
+[verb][vl805.c ] 1314:scan_host           : [0x5622515b5a60] >> 0000:03:00.00-0000:0000
+[verb][vl805.c ] 1322:scan_host           : [0x5622515b5a60] << !pci_filter_match
 
 
