@@ -71,23 +71,9 @@ case $sys in
 		echo >>$c '#define PCI_HAVE_LINUX_BYTEORDER_H'
 		echo >>$c '#define PCI_PATH_PROC_BUS_PCI "/proc/bus/pci"'
 		echo >>$c '#define PCI_PATH_SYS_BUS_PCI "/sys/bus/pci"'
-		case $cpu in
-				i?86|x86_64)	echo_n " i386-ports"
-						echo >>$c '#define PCI_HAVE_PM_INTEL_CONF'
-						;;
-		esac
 		echo >>$c '#define PCI_HAVE_64BIT_ADDRESS'
 		;;
 	sunos)
-		case $cpu in
-				i?86)		echo_n " i386-ports"
-						echo >>$c "#define PCI_HAVE_PM_INTEL_CONF"
-						;;
-				*)
-						echo " The PCI library does not support Solaris for this architecture: $cpu"
-						exit 1
-						;;
-		esac
 		echo >>$c '#define PCI_HAVE_STDINT_H'
 		;;
 	freebsd*|kfreebsd*)
@@ -130,25 +116,14 @@ case $sys in
 		LIBRESOLV=
 		;;
 	gnu)
-		echo_n " hurd i386-ports"
 		echo >>$c '#define PCI_HAVE_PM_HURD_CONF'
-		echo >>$c '#define PCI_HAVE_PM_INTEL_CONF'
 		;;
 	djgpp)
-		echo_n " i386-ports"
-		echo >>$c '#define PCI_HAVE_PM_INTEL_CONF'
 		;;
 	cygwin)
-		echo_n " i386-ports"
-		echo >>$c '#define PCI_HAVE_PM_INTEL_CONF'
 		echo >>$m 'WITH_LIBS+=-lioperm'
 		;;
 	beos|haiku)
-		case $cpu in
-				i?86|x86_64)	echo_n " i386-ports"
-						echo >>$c '#define PCI_HAVE_PM_INTEL_CONF'
-						;;
-		esac
 		echo >>$c '#define PCI_HAVE_STDINT_H'
 		;;
 	sylixos)
