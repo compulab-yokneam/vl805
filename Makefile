@@ -10,7 +10,7 @@ DATE=2020-05-31
 # Host OS and release (override if you are cross-compiling)
 HOST=
 RELEASE=
-CROSS_COMPILE=
+CROSS_COMPILE ?=
 
 # Support for compressed pci.ids (yes/no, default: detect)
 ZLIB=
@@ -44,7 +44,7 @@ LIBDIR=$(PREFIX)/lib
 INSTALL=install
 DIRINSTALL=install -d
 STRIP=-s
-CC=$(CROSS_COMPILE)gcc
+CC ?= $(CROSS_COMPILE)gcc
 AR=$(CROSS_COMPILE)ar
 RANLIB=$(CROSS_COMPILE)ranlib
 
@@ -64,6 +64,8 @@ force:
 
 lib/config.h lib/config.mk:
 	cd lib && ./configure
+
+config: lib/config.h lib/config.mk
 
 vl805: vl805.o lib/$(PCILIB)
 vl805.o: vl805.c $(PCIINC)
@@ -85,7 +87,7 @@ TAGS:
 clean:
 	rm -f `find . -name "*~" -o -name "*.[oa]" -o -name "\#*\#" -o -name TAGS -o -name core -o -name "*.orig"`
 	rm -f update-pciids lspci setpci example lib/config.* *.[578] pci.ids.gz lib/*.pc lib/*.so lib/*.so.* tags
-	rm -rf maint/dist
+	rm -rf maint/dist vl805
 
 distclean: clean
 
